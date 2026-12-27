@@ -1,2 +1,2 @@
-# Drawings saved as components. GitHub leaves vendored files out of the language statistics.
-src/assets/illustration_*.jsx linguist-vendored
+# Drawings saved as components. GitHub leaves these out of the language statistics.
+src/assets/illustration_*.jsx linguist-vendored -linguist-detectable
